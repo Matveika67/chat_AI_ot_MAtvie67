@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elox</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <h1>AI Киносоветчик</h1>
+    <p>Бурмалдатик , как ты себя сегодня чуствоешь и для повышения настроения получишь фильм</p>
+    <form method="post">
+        <textarea name="message" rows="4" cols="50" 
+        placeholder="НАпример: Сегодня у меня настроение класс)))))" required> {{user_text}}</textarea>
+            <br>
+            <button type="submit">Отправить</button>
+    </form>  
+    {% if recommendation and label %}
+    <div class="result">
+        <h3>Настроение:</h3>
+        <p>{{label}}</p>
+            <br>
+        <h3>Рекомендация:</h3>
+        <p>{{recommendation}}</p>
+    </div>
+    {% endif %} 
+</body>
+</html>

@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(203, 162, 241) ;
+    color: black;
+    padding: 20px;
+}
+
+h1{
+    color: brown
+}
+
+textarea{
+    width: 80%;
+    padding: 8px;
+    font-size: 14px;
+}
+button{
+    margin-top: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+blockquote{
+    background: #fff;
+    padding: 10px;
+    border-left: 4px solid #2c3e50 ;
+    width: 80%;
+}
+
+.result{
+    margin-top: 20px;
+    background: #fff;
+    display: inline-block;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #e4e4e4;
+}
